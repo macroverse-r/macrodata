@@ -3,7 +3,7 @@
 ^dev$
 ^data-raw$
 ^\.ai$
-^CLAUDE\.md$
+^AGENTS\.md$
 ^README\.Rmd$
 ^_pkgdown\.yml$
 ^docs$
